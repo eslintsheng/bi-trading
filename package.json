@@ -1,0 +1,32 @@
+{
+  "name": "binance-stablecoin-monitor",
+  "version": "1.0.0",
+  "description": "币安稳定币现货行情监听和报警系统",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop binance-monitor",
+    "pm2:restart": "pm2 restart binance-monitor",
+    "pm2:delete": "pm2 delete binance-monitor",
+    "pm2:logs": "pm2 logs binance-monitor",
+    "pm2:status": "pm2 status",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "binance",
+    "crypto",
+    "monitor",
+    "trading",
+    "stablecoin"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "pm2": "^5.3.0"
+  }
+}
+

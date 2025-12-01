@@ -1,0 +1,10 @@
+node_modules/
+npm-debug.log
+.DS_Store
+*.log
+.env
+logs/
+.pm2/
+config.json
+!config.example.json
+
